@@ -325,7 +325,7 @@
           "text": "انتهت الفوضى.",
           "start_s": 15.2,
           "end_s": 16.9,
-          "position": "center",
+          "position": "lower_third",
           "style": "headline"
         }
       ],
@@ -340,7 +340,8 @@
           "16x9"
         ],
         "tool": "After Effects / CapCut — not generated",
-        "color": "#33650C"
+        "color": "#33650C",
+        "graphic": "green_line"
       },
       "status": "scripted",
       "vo_start_s": 14.8,
@@ -390,7 +391,7 @@
       "status": "scripted",
       "vo_start_s": 17.3,
       "vo_end_s": 21.6,
-      "subtitle_ar": "مع Season Venue… طلب واحد: مناسبتك، وضيوفك، وميزانيتك.",
+      "subtitle_ar": "مع سيزون فينيو… طلب واحد: مناسبتك، وضيوفك، وميزانيتك.",
       "shows_product_ui": true,
       "screen_insert": {
         "flow_steps": [
@@ -608,7 +609,8 @@
           "16x9"
         ],
         "tool": "After Effects / CapCut",
-        "color": "#33650C"
+        "color": "#33650C",
+        "graphic": "end_card"
       },
       "status": "scripted",
       "vo_start_s": 37.6,
